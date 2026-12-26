@@ -1,1 +1,0 @@
-(()=>{"use strict";(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,67053,a=>{let b={lenis:null};a.s(["q",0,b,"y",0,function(a){b.lenis?b.lenis.scrollTo(a,{immediate:!0,force:!0}):scrollTo({top:a,behavior:"instant"})}])},6900,a=>{a.s(["f",0,()=>matchMedia("(prefers-reduced-motion:reduce)").matches])}]);})()
